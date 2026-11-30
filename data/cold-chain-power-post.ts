@@ -6,15 +6,15 @@ export const coldChainPowerPost: BlogPost = {
   date: "November 30, 2026", dateISO: "2026-11-30", readTime: "5 min read",
   title: "Cold Storage Door Power Failure: Plan Access and Recovery",
   excerpt: "Specify power-loss behavior, manual operation and restart responsibilities for industrial doors at cold-chain warehouses before approving an export project.",
-  image: "/images/blog/industrial-door-final-check.webp",
-  imageAlt: "SEPPES rigid high-speed door at an industrial access opening",
+  image: "/images/blog/catalog-rigid-door-front.webp",
+  imageAlt: "Front view of a SEPPES rigid high-speed door with silver slats and a grey frame",
   keywords: ["cold storage door power failure", "industrial door backup power", "high-speed door manual release", "cold-chain door restart"],
   intro: "Plan a cold storage door power failure around people, product protection and controlled recovery. Confirm what the selected door does when power is lost, how authorized personnel can operate it, which controls remain available and who approves restart. The correct arrangement depends on the opening, door construction, site escape provisions and electrical design; a generic backup-power promise is not enough.",
   quickQuestion: "What should buyers confirm before a cold-chain door loses power?",
   quickAnswer: "Agree the power-loss state, approved manual operation, required backup loads, restart logic and local responsibilities for each door. Confirm those arrangements against the selected drive and controller, then validate them during commissioning with competent personnel.",
   quickFacts: [["Operating state", "Define behavior on power loss"], ["Manual access", "Model-specific procedure"], ["Backup supply", "Electrical design required"], ["Restart", "Controlled verification"]],
-  leadImage: "/images/blog/rapid-door-zone-separation.jpg",
-  leadImageAlt: "SEPPES PVC rapid doors separating adjoining production zones",
+  leadImage: "/images/blog/catalog-blue-cold-room-door.webp",
+  leadImageAlt: "Blue SEPPES rapid door beneath a refrigeration unit inside a cold room",
   leadImageCaption: "Map each opening and its operational role before specifying power-loss and recovery behavior.",
   sections: [
     {heading: "Cold-chain investment makes power continuity a buyer question", paragraphs: [
@@ -30,7 +30,7 @@ export const coldChainPowerPost: BlogPost = {
       "Rigid spiral doors use an aluminium-alloy slat curtain and may serve frequent exterior or temperature-separated access. Industrial sectional doors use rigid panels and project-specific track and lifting arrangements. For both families, ask how the moving assembly is supported and what the approved manual procedure requires. Never infer that a door can be lifted safely from its appearance.",
       "Any manual release or alternative operating arrangement must match the supplied model. Maintenance involving tensioned components, suspended assemblies or electrical equipment belongs to competent personnel following the applicable procedure."
     ], table: {caption: "Power-loss questions by door family", headers: ["Door family", "Confirm with the supplier"], rows: [["PVC rapid", "Drive, brake and approved manual operation"], ["Zipper rapid", "Power-loss behavior separately from curtain recovery"], ["Rigid spiral", "Slat support, drive and release procedure"], ["Sectional", "Lifting system, balancing arrangement and manual operation"]]},
-      image: "/images/blog/rapid-door-production-line.jpg", imageAlt: "SEPPES rapid doors beside industrial production equipment", imageCaption: "Door operation and connected equipment need coordinated recovery procedures; the photograph illustrates an installation, not backup-power capability."
+      image: "/images/blog/catalog-cold-room-entrance.webp", imageAlt: "Blue rapid door at an insulated cold-room entrance with a wall-mounted controller", imageFit: "contain", imageCaption: "Confirm the drive, controller and approved manual procedure for each cold-room opening before agreeing its power-loss behavior."
     },
     {heading: "Size backup power around the complete agreed load", paragraphs: [
       "Give the electrical designer the selected motor and controller data, supply requirements, starting behavior and intended operating duty during an outage. Identify any required sensors, access controls, communications and interfaces. A backup unit suitable for a controller alone may not be suitable for driving the door.",
