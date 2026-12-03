@@ -1,3 +1,4 @@
+import { doorHandoverPost } from "./door-handover-post";
 import { coldChainPowerPost } from "./cold-chain-power-post";
 import { amrDoorPost } from "./amr-door-post";
 import { industrialDoorMaintenancePlanPost } from "./industrial-door-maintenance-plan-post";
@@ -66,6 +67,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  doorHandoverPost,
   coldChainPowerPost,
   amrDoorPost,
   industrialDoorMaintenancePlanPost,
