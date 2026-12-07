@@ -1,3 +1,4 @@
+import { coldRoomCondensationPost } from "./cold-room-condensation-post";
 import { doorHandoverPost } from "./door-handover-post";
 import { coldChainPowerPost } from "./cold-chain-power-post";
 import { amrDoorPost } from "./amr-door-post";
@@ -67,6 +68,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  coldRoomCondensationPost,
   doorHandoverPost,
   coldChainPowerPost,
   amrDoorPost,
