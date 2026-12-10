@@ -1,3 +1,4 @@
+import { forkliftPedestrianPost } from "./forklift-pedestrian-post";
 import { coldRoomCondensationPost } from "./cold-room-condensation-post";
 import { doorHandoverPost } from "./door-handover-post";
 import { coldChainPowerPost } from "./cold-chain-power-post";
@@ -68,6 +69,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  forkliftPedestrianPost,
   coldRoomCondensationPost,
   doorHandoverPost,
   coldChainPowerPost,
