@@ -4,7 +4,7 @@ export const coldRoomCondensationPost: BlogPost = {
  title: "Cold Room Door Condensation: Specify the Whole Entrance",
  excerpt: "Plan cold-room door condensation and frost control around humidity, traffic, seals and refrigeration conditions before selecting a rapid or rigid door.",
  keywords: ["cold room door condensation", "freezer door frost control", "high-speed cold room door"],
- image: "/images/blog/catalog-blue-door-conveyor.webp", imageAlt: "Blue SEPPES rapid door beside a roller conveyor and wall-mounted controls",
+ image: "/images/blog/catalog-blue-cold-room-door.webp", imageAlt: "Blue SEPPES rapid door beneath a refrigeration unit inside a cold room",
  intro: "Address cold room door condensation by checking moisture entry, surface temperatures, traffic and the condition of the complete entrance. A faster door can reduce unnecessary exposure, but it cannot independently correct humid supply air, pressure imbalance or an unsuitable building detail. Select the door together with the refrigeration designer and confirm the temperature and moisture conditions for its actual configuration.",
  quickQuestion: "Can a high-speed door stop cold-room condensation?",
  quickAnswer: "A correctly selected rapid door can limit unnecessary open time, but condensation control also depends on humidity, surface temperatures, pressure relationships and entrance detailing. Investigate those conditions before specifying seals, heaters, a vestibule or changes to door timing.",

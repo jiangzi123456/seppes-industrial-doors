@@ -4,7 +4,7 @@ export const forkliftPedestrianPost: BlogPost = {
  title: "Warehouse Doors: Separate Forklift and Pedestrian Access",
  excerpt: "Plan warehouse door layouts around separate pedestrian routes, loaded forklift clearance, sightlines and activation before selecting an industrial door.",
  keywords: ["warehouse door pedestrian separation", "forklift door access", "high-speed warehouse door layout"],
- image: "/images/blog/catalog-rigid-door-front.webp", imageAlt: "SEPPES rigid high-speed door with silver slats in an industrial building",
+ image: "/images/blog/transparent-rapid-door-warehouse.jpg", imageAlt: "Yellow SEPPES rapid warehouse door with transparent panels beside a separate smaller doorway",
  intro: "Plan warehouse door pedestrian separation before choosing the vehicle door. Map where people walk, where loaded forklifts turn and where each route reaches the opening. Provide separate pedestrian access wherever practicable and have the site team assess the complete crossing. Door speed, vision panels and protective devices support a design; they do not replace a suitable traffic layout.",
  quickQuestion: "Should pedestrians share a forklift door?",
  quickAnswer: "Prefer a separate pedestrian route and doorway wherever practicable. If interaction cannot be avoided, assess the complete layout, visibility, traffic patterns and operating controls with competent site specialists. Do not treat a fast-opening curtain or a presence sensor as permission for people and vehicles to share an uncontrolled crossing.",
