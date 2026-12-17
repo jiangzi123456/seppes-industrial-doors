@@ -1,3 +1,4 @@
+import { dockLeakagePost } from "./dock-leakage-post";
 import { washdownDoorPost } from "./washdown-door-post";
 import { forkliftPedestrianPost } from "./forklift-pedestrian-post";
 import { coldRoomCondensationPost } from "./cold-room-condensation-post";
@@ -70,6 +71,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  dockLeakagePost,
   washdownDoorPost,
   forkliftPedestrianPost,
   coldRoomCondensationPost,
