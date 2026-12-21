@@ -1,3 +1,4 @@
+import { peakDutyPost } from "./peak-duty-post";
 import { dockLeakagePost } from "./dock-leakage-post";
 import { washdownDoorPost } from "./washdown-door-post";
 import { forkliftPedestrianPost } from "./forklift-pedestrian-post";
@@ -71,6 +72,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  peakDutyPost,
   dockLeakagePost,
   washdownDoorPost,
   forkliftPedestrianPost,
