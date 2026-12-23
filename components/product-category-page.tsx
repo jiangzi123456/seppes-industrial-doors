@@ -16,7 +16,7 @@ export function ProductCategoryPage({ category }: { category: ProductCategory })
     path,
     name: category.name,
     description: category.description,
-    itemType: "Product",
+    itemType: "WebPage",
     items: category.products.map((product) => ({
       name: product.name,
       path: `/products/${product.slug}`,

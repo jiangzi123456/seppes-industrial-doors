@@ -115,9 +115,6 @@ export function ProductDetailLayout({ product }: { product: ProductDetailContent
     name: product.name,
     description: product.heroDescription,
     image: product.heroImage,
-    category: product.category,
-    series: product.series,
-    parameters: product.parameters,
     faqs: product.faqs,
   });
   return <><div className="product-page">

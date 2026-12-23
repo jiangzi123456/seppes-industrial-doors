@@ -7,7 +7,7 @@ type CollectionSchemaInput = {
   name: string;
   description: string;
   items: ReadonlyArray<{ name: string; path: string; image?: string }>;
-  itemType?: "Product" | "Article" | "CreativeWork";
+  itemType?: "WebPage" | "Article" | "CreativeWork";
 };
 
 type ProductSchemaInput = {
@@ -15,9 +15,6 @@ type ProductSchemaInput = {
   name: string;
   description: string;
   image: string;
-  category: string;
-  series: string;
-  parameters: ReadonlyArray<Pair>;
   faqs: ReadonlyArray<Pair>;
 };
 
@@ -75,7 +72,6 @@ export function createCollectionPageSchema({
 
 export function createProductPageSchema(product: ProductSchemaInput) {
   const url = `${siteUrl}/products/${product.slug}`;
-  const productId = `${url}#product`;
 
   return {
     "@context": "https://schema.org",
@@ -87,24 +83,7 @@ export function createProductPageSchema(product: ProductSchemaInput) {
         description: product.description,
         image: `${siteUrl}${product.image}`,
         url,
-        mainEntity: { "@id": productId },
-        about: { "@id": productId },
         publisher: { "@id": `${siteUrl}/#organization` },
-      },
-      {
-        "@type": "Product",
-        "@id": productId,
-        name: product.name,
-        description: product.description,
-        image: [`${siteUrl}${product.image}`],
-        url,
-        category: product.category,
-        brand: { "@type": "Brand", name: "SEPPES" },
-        manufacturer: { "@id": `${siteUrl}/#organization` },
-        additionalProperty: [
-          { "@type": "PropertyValue", name: "Series", value: product.series },
-          ...product.parameters.map(([name, value]) => ({ "@type": "PropertyValue", name, value })),
-        ],
       },
       { "@id": `${url}#faq`, ...createFaqPageSchema(product.faqs) },
     ],

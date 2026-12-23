@@ -43,9 +43,6 @@ const schema = createProductPageSchema({
   name: "High Speed Roll Up Door",
   description: "PVC high speed roll up door for frequent industrial traffic, with configurable activation, safety and control options.",
   image: "/images/high-speed-roll-up-door-product.jpg",
-  category: "High Speed Doors",
-  series: "PVC Series",
-  parameters,
   faqs,
 });
 export default function HighSpeedRollUpDoorPage(){return <><div className="product-page">

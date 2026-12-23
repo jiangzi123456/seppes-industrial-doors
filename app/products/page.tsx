@@ -40,7 +40,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
     path: pagePath,
     name: `SEPPES Industrial Door Products${current > 1 ? ` – Page ${current}` : ""}`,
     description: "Industrial door and loading dock systems organized for application-led product selection.",
-    itemType: "Product",
+    itemType: "WebPage",
     items: visibleProducts.map((product) => ({ name: product.name, path: `/products/${product.slug}` })),
   });
   const structuredData = {
