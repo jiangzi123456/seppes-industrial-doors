@@ -57,6 +57,7 @@ Do not force all ten elements into separate sections when a shorter article woul
 - Write a unique title and meta description aligned with the visible page.
 - Link to the matching product, solution, supporting article and contact page when they genuinely help the reader.
 - Use descriptive image filenames, meaningful alt text and captions that add application context.
+- For in-article photos, start with the approved 2025 SEPPES brochure Links folder. Compare candidates visually with existing news covers and body photos. Prefer unused photographs that fit the section, even when an existing crop has a different filename. Preserve originals, export optimized copies for the figure ratio (normally 16:10), and check orientation, subject framing and captions on desktop and mobile.
 - Before publication, compare the proposed cover against all existing news covers, including visually identical photos with different filenames or crops. Use a distinct, topic-matched approved photograph for each article cover. Check the homepage news row and paginated news list together; do not solve duplicate covers by merely renaming an asset. Preserve explicitly user-selected covers when replacing duplicates.
 - Add Article schema to editorial pages. Add FAQ schema only when the same useful questions and answers are visible on the page.
 - Use a canonical URL and include indexable articles in the sitemap.

@@ -15,8 +15,8 @@ export const doorPackingPost: BlogPost = {
   quickQuestion: "How can an importer check a shipment with several similar doors?",
   quickAnswer: "Read the list in both directions. Pick one opening and find every package it needs. Then pick one crate and identify which openings receive its contents. Resolve any unassigned guides, drives or accessories while the supplier can still check the packing.",
   quickFacts: [["Drawing", "Opening reference"], ["Label", "Package number"], ["Freight", "Packed size and weight"], ["Receiving", "Contents by opening"]],
-  leadImage: "/images/blog/seppes-product-export-shipment.jpg",
-  leadImageAlt: "A forklift carrying a long wooden case beside an open shipping container",
+  leadImage: "/images/blog/packing-list-container.webp",
+  leadImageAlt: "Red forklift at an open freight container on a covered loading dock",
   leadImageCaption: "Give the freight forwarder the dimensions and gross weight of the longest package as well as the shipment total.",
   sections: [
     {heading: "One missing reference can hold up an installation", paragraphs: [
@@ -30,7 +30,7 @@ export const doorPackingPost: BlogPost = {
     {heading: "Check the parts that vary by door type", paragraphs: [
       "For PVC rapid doors, match the curtain dimensions, vision band and drive side to the drawing. For zipper rapid doors, identify the matching curtain edges and guides. If the order includes spare parts, list them separately so the crew can distinguish them from components needed on day one.",
       "For rigid spiral doors, identify the slat assemblies, track sets and drive packages for each opening. For industrial sectional doors, check the panel sequence, window positions, track configuration and lifting hardware against the approved parts list. Keep the supplier’s identification on matched assemblies."
-    ], image: "/images/blog/industrial-door-final-check.webp", imageAlt: "Silver slatted industrial door between steel columns in a workshop", imageCaption: "A front view helps identify the curtain. Use the approved drawing to match the tracks and drive."},
+    ], image: "/images/blog/packing-list-openings.webp", imageAlt: "Two raised blue rapid doors beside a larger floor-level door in the same room", imageCaption: "Assign each opening its own ID. Even the two similar raised doors need separate entries for their guides and controls."},
     {heading: "Check the route before booking freight", paragraphs: [
       "Australia’s 2026–27 brown marmorated stink bug measures identify China among the origins that may face random onshore inspections for shipments from September 1 through April 30. Ask the importer to check the goods, shipping dates, routing and transport mode against the Australian Department of Agriculture, Fisheries and Forestry guidance. Inspection eligibility alone does not establish a treatment requirement.",
       "For a US delivery, review regulated wood packaging with the importer. USDA APHIS guidance covers treatment and marking for regulated wood used to support or protect cargo. Include pallets, timber supports and loose bracing in that discussion, even when the case walls are made of processed board. Have the broker confirm which materials fall within scope before loading."
@@ -38,7 +38,7 @@ export const doorPackingPost: BlogPost = {
     {heading: "Plan the handoff from container to work area", paragraphs: [
       "Send the forwarder the outside dimensions of each packed unit, including projections. Ask the local handling contractor to review the heaviest case, the longest case and the route through the building. A package that fits through the receiving door may still have too little turning space in the next aisle.",
       "At receipt, compare visible labels with the final list and record any damage or discrepancies before distributing parts. If a case has been opened for inspection, reconcile its contents against the item breakdown. Refer unclear or damaged assemblies to the supplier before installation."
-    ], image: "/images/blog/rapid-door-production-workflow.jpg", imageAlt: "Blue rapid door with a vision strip and yellow barriers beside the approach", imageCaption: "Include fixed barriers and turns on the route from the receiving bay to each opening."},
+    ], image: "/images/blog/packing-list-route.webp", imageAlt: "Yellow guardrails lining the approach to a silver industrial door", imageCaption: "Measure the clear width between guardrails along the delivery route before scheduling a long crate."},
     {heading: "What to send SEPPES for a packing review", paragraphs: [
       "Send a marked plan with opening dimensions, door quantities, application, traffic frequency, environmental conditions and controls. Include the destination country, delivery location, installation sequence, access restrictions and any available site photographs.",
       "Ask SEPPES which items can be grouped by installation phase, which long parts will share a case and when final packed dimensions will be available. Give the approved revision to the importer, forwarder and receiving supervisor."
