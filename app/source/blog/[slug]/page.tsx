@@ -127,7 +127,7 @@ export default async function BlogArticlePage({ params }: Props) {
     description: post.excerpt,
     image: `https://www.seppesde.com${post.image}`,
     datePublished: post.dateISO,
-    dateModified: isFoodArticle ? "2026-09-11" : isAirflowArticle ? "2026-09-09" : isRapidDoorArticle ? "2026-09-07" : post.dateISO,
+    dateModified: post.updatedISO ?? post.dateISO,
     author: { "@type": "Organization", name: "SEPPES" },
     publisher: { "@type": "Organization", name: "SEPPES" },
     mainEntityOfPage: `https://www.seppesde.com/source/blog/${post.slug}`,

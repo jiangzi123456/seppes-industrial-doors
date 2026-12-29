@@ -1,0 +1,24 @@
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.links a {
+  display: grid;
+  place-items: center;
+  padding: 14px 12px;
+  background: #f3f7fb;
+  border: 1px solid #d5e2ef;
+  border-radius: 8px;
+  color: #084e85;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.links a:hover, .links a:focus-visible {
+  background: #0069af;
+  color: white;
+}

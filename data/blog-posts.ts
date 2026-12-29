@@ -59,6 +59,7 @@ export type BlogPost = {
   category: string;
   date: string;
   dateISO: string;
+  updatedISO?: string;
   readTime: string;
   title: string;
   excerpt: string;
@@ -103,6 +104,7 @@ export const blogPosts: BlogPost[] = [
   ...editorialPosts,
   {
     slug: "new-generation-high-speed-roll-up-door",
+    updatedISO: "2026-09-07",
     category: "Product News",
     date: "August 19, 2026",
     dateISO: "2026-08-19",
@@ -187,6 +189,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "control-dust-and-airflow-between-production-zones",
+    updatedISO: "2026-09-09",
     category: "Solutions",
     date: "August 18, 2026",
     dateISO: "2026-08-18",
@@ -304,6 +307,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "high-speed-roll-up-door-food-material-access",
+    updatedISO: "2026-09-11",
     category: "Solutions",
     date: "August 17, 2026",
     dateISO: "2026-08-17",
