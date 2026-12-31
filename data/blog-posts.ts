@@ -1,3 +1,4 @@
+import { curtainPost } from "./curtain-post";
 import { pestPost } from "./pest-post";
 import { doorPackingPost } from "./door-packing-post";
 import { peakDutyPost } from "./peak-duty-post";
@@ -75,6 +76,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  curtainPost,
   pestPost,
   doorPackingPost,
   peakDutyPost,
